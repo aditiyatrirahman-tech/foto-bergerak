@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory W You</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="header fade-in">
+      <h1 class="title">📸</h1>
+      <p class="subtitle">Lucu juga ya bisa sedekat ini 😊</p>
+    </div>
+
+    <div class="slideshow-container">
+      <div class="slide active">
+        <img
+          src="WhatsApp Image 2025-08-23 at 17.29.50_7fbe7bcb.jpg"
+          alt="Kelompok teman tersenyum di pantai saat matahari terbenam dengan langit berwarna oranye dan ungu"
+        />
+        <div class="slide-content">
+          <h3 class="slide-title">Moment</h3>
+          <p class="slide-date">27 Juni 2025</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img
+          src="WhatsApp Image 2025-08-31 at 03.52.26_533be747.jpg"
+          alt="Perayaan ulang tahun dengan kue dan lilin di ruangan yang dihiasi balon warna-warni"
+        />
+        <div class="slide-content">
+          <h3 class="slide-title">Moment</h3>
+          <p class="slide-date">27 Juni 2025</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img
+          src="WhatsApp Image 2025-08-31 at 04.21.44_2a495fec.jpg"
+          alt="Keluarga berkumpul di taman dengan latar belakang pepohonan hijau dan bunga-bunga"
+        />
+        <div class="slide-content">
+          <h3 class="slide-title">Moment</h3>
+          <p class="slide-date">30 Agustus 2025</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img
+          src="WhatsApp Image 2025-08-31 at 03.46.35_c61ed659.jpg"
+          alt="Wisuda dengan toga dan topi lempar di depan gedung kampus yang megah"
+        />
+        <div class="slide-content">
+          <h3 class="slide-title">Moment</h3>
+          <p class="slide-date">30 Agustus 2025</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="dots-container">
+      <div class="dot active" data-index="0"></div>
+      <div class="dot" data-index="1"></div>
+      <div class="dot" data-index="2"></div>
+      <div class="dot" data-index="3"></div>
+      <div class="dot" data-index="4"></div>
+    </div>
+
+    <div class="controls">
+      <button class="control-btn" id="prev-btn">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="control-btn heartbeat" id="play-pause-btn">
+        <i class="fas fa-play"></i>
+      </button>
+      <button class="control-btn" id="next-btn">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress" id="progress"></div>
+    </div>
+
+    <div class="music-player">
+      <div class="music-info">
+        <h4 class="music-title">style-taylor swift</h4>
+        <p>Sedang diputar</p>
+      </div>
+      <div class="music-controls">
+        <button class="control-btn" id="volume-btn">
+          <i class="fas fa-volume-up"></i>
+        </button>
+      </div>
+    </div>
+
+    <audio id="background-music" loop>
+      <source
+        src="style-taylor swift.mp3"
+        type="audio/mpeg"
+      />
+      Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
